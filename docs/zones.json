@@ -1,17 +1,17 @@
 {
-  "generated_at_utc": "2026-12-01T10:26:28+00:00",
+  "generated_at_utc": "2026-12-02T17:16:14+00:00",
   "tickers": {
     "SPY": {
       "Daily": {
-        "last_close": 732.92,
-        "as_of": "2026-11-30",
+        "last_close": 738.87,
+        "as_of": "2026-12-02",
         "zones": [
           {
             "type": "Resistance",
-            "low": 773.27,
+            "low": 773.42,
             "high": 781.62,
             "touches": 6,
-            "distance_pct": 6.06,
+            "distance_pct": 5.2,
             "note": "",
             "formation": ""
           },
@@ -20,25 +20,25 @@
             "low": 749.53,
             "high": 762.04,
             "touches": 8,
-            "distance_pct": 3.22,
+            "distance_pct": 2.39,
             "note": "",
             "formation": ""
           },
           {
             "type": "Support",
             "low": 734.59,
-            "high": 758.58,
-            "touches": 20,
-            "distance_pct": 1.86,
+            "high": 748.9,
+            "touches": 12,
+            "distance_pct": 0.39,
             "note": "",
             "formation": "DBR"
           },
           {
-            "type": "Resistance",
-            "low": 735.46,
-            "high": 743.56,
-            "touches": 1,
-            "distance_pct": 0.9,
+            "type": "Support",
+            "low": 686.75,
+            "high": 697.84,
+            "touches": 8,
+            "distance_pct": -6.13,
             "note": "",
             "formation": ""
           },
@@ -47,7 +47,7 @@
             "low": 671.46,
             "high": 682.03,
             "touches": 0,
-            "distance_pct": -7.66,
+            "distance_pct": -8.41,
             "note": "",
             "formation": "RBR"
           },
@@ -56,31 +56,31 @@
             "low": 629.28,
             "high": 640.37,
             "touches": 0,
-            "distance_pct": -13.38,
+            "distance_pct": -14.08,
             "note": "",
             "formation": "DBR"
           }
         ]
       },
       "Weekly": {
-        "last_close": 732.92,
+        "last_close": 738.84,
         "as_of": "2026-11-30",
         "zones": [
           {
             "type": "Resistance",
-            "low": 774.7,
-            "high": 786.29,
+            "low": 774.6,
+            "high": 786.39,
             "touches": 2,
-            "distance_pct": 6.49,
+            "distance_pct": 5.64,
             "note": "",
             "formation": ""
           },
           {
             "type": "Resistance",
-            "low": 749.2,
-            "high": 760.8,
+            "low": 749.1,
+            "high": 760.9,
             "touches": 2,
-            "distance_pct": 3.01,
+            "distance_pct": 2.19,
             "note": "",
             "formation": ""
           },
@@ -89,7 +89,7 @@
             "low": 702.28,
             "high": 724.87,
             "touches": 4,
-            "distance_pct": -2.64,
+            "distance_pct": -3.42,
             "note": "",
             "formation": "RBR"
           },
@@ -98,7 +98,7 @@
             "low": 568.44,
             "high": 584.85,
             "touches": 15,
-            "distance_pct": -21.32,
+            "distance_pct": -21.95,
             "note": "",
             "formation": "RBR"
           },
@@ -107,7 +107,7 @@
             "low": 539.44,
             "high": 560.81,
             "touches": 10,
-            "distance_pct": -24.94,
+            "distance_pct": -25.54,
             "note": "",
             "formation": "RBR"
           },
@@ -116,31 +116,31 @@
             "low": 403.74,
             "high": 420.76,
             "touches": 7,
-            "distance_pct": -43.66,
+            "distance_pct": -44.11,
             "note": "",
             "formation": ""
           }
         ]
       },
       "Monthly": {
-        "last_close": 732.92,
-        "as_of": "2026-11-01",
+        "last_close": 738.87,
+        "as_of": "2026-12-01",
         "zones": [
           {
             "type": "Support",
             "low": 615.52,
             "high": 649.48,
             "touches": 2,
-            "distance_pct": -13.7,
+            "distance_pct": -14.4,
             "note": "",
             "formation": "RBR"
           },
           {
             "type": "Support",
-            "low": 611.25,
-            "high": 631.26,
+            "low": 611.76,
+            "high": 630.75,
             "touches": 2,
-            "distance_pct": -15.24,
+            "distance_pct": -15.92,
             "note": "",
             "formation": ""
           },
@@ -149,7 +149,7 @@
             "low": 539.44,
             "high": 586.12,
             "touches": 7,
-            "distance_pct": -23.21,
+            "distance_pct": -23.83,
             "note": "",
             "formation": "RBR"
           },
@@ -158,16 +158,16 @@
             "low": 483.8,
             "high": 524.61,
             "touches": 3,
-            "distance_pct": -31.21,
+            "distance_pct": -31.76,
             "note": "",
             "formation": "RBR"
           },
           {
             "type": "Support",
             "low": 459.44,
-            "high": 483.75,
+            "high": 483.24,
             "touches": 3,
-            "distance_pct": -35.36,
+            "distance_pct": -35.88,
             "note": "",
             "formation": ""
           },
@@ -176,7 +176,7 @@
             "low": 409.21,
             "high": 431.73,
             "touches": 2,
-            "distance_pct": -42.63,
+            "distance_pct": -43.09,
             "note": "",
             "formation": ""
           }
@@ -185,15 +185,15 @@
     },
     "QQQ": {
       "Daily": {
-        "last_close": 658.15,
-        "as_of": "2026-11-30",
+        "last_close": 665.94,
+        "as_of": "2026-12-02",
         "zones": [
           {
             "type": "Resistance",
-            "low": 741.93,
-            "high": 753.03,
+            "low": 742.18,
+            "high": 752.79,
             "touches": 3,
-            "distance_pct": 13.57,
+            "distance_pct": 12.24,
             "note": "",
             "formation": ""
           },
@@ -202,16 +202,16 @@
             "low": 721.89,
             "high": 737.62,
             "touches": 6,
-            "distance_pct": 10.63,
+            "distance_pct": 9.34,
             "note": "",
             "formation": ""
           },
           {
             "type": "Support",
-            "low": 702.81,
-            "high": 726.83,
-            "touches": 57,
-            "distance_pct": 8.61,
+            "low": 692.93,
+            "high": 711.28,
+            "touches": 42,
+            "distance_pct": 5.43,
             "note": "",
             "formation": "DBR"
           },
@@ -220,58 +220,58 @@
             "low": 686.37,
             "high": 704.66,
             "touches": 7,
-            "distance_pct": 6.2,
+            "distance_pct": 4.96,
             "note": "",
             "formation": ""
           },
           {
             "type": "Support",
-            "low": 686.48,
-            "high": 701.24,
-            "touches": 23,
-            "distance_pct": 5.43,
+            "low": 673.3,
+            "high": 701.59,
+            "touches": 13,
+            "distance_pct": 3.23,
             "note": "",
-            "formation": "RBR"
+            "formation": "DBR"
           },
           {
             "type": "Support",
-            "low": 653.7,
-            "high": 664.81,
-            "touches": 6,
-            "distance_pct": 0.17,
+            "low": 653.95,
+            "high": 664.56,
+            "touches": 8,
+            "distance_pct": -1.0,
             "note": "",
             "formation": "DBR"
           }
         ]
       },
       "Weekly": {
-        "last_close": 658.15,
+        "last_close": 665.93,
         "as_of": "2026-11-30",
         "zones": [
           {
             "type": "Resistance",
-            "low": 754.56,
-            "high": 771.16,
+            "low": 754.39,
+            "high": 771.33,
             "touches": 1,
-            "distance_pct": 15.91,
+            "distance_pct": 14.56,
             "note": "",
             "formation": ""
           },
           {
             "type": "Resistance",
-            "low": 733.31,
-            "high": 749.92,
+            "low": 733.15,
+            "high": 750.08,
             "touches": 2,
-            "distance_pct": 12.68,
+            "distance_pct": 11.37,
             "note": "",
             "formation": ""
           },
           {
             "type": "Resistance",
-            "low": 684.88,
-            "high": 701.49,
+            "low": 684.72,
+            "high": 701.65,
             "touches": 2,
-            "distance_pct": 5.32,
+            "distance_pct": 4.09,
             "note": "",
             "formation": ""
           },
@@ -280,7 +280,7 @@
             "low": 642.21,
             "high": 675.97,
             "touches": 6,
-            "distance_pct": 0.14,
+            "distance_pct": -1.03,
             "note": "",
             "formation": "RBR"
           },
@@ -289,7 +289,7 @@
             "low": 555.6,
             "high": 587.74,
             "touches": 0,
-            "distance_pct": -13.14,
+            "distance_pct": -14.15,
             "note": "",
             "formation": "DBR"
           },
@@ -298,22 +298,22 @@
             "low": 443.06,
             "high": 465.74,
             "touches": 11,
-            "distance_pct": -30.96,
+            "distance_pct": -31.76,
             "note": "",
             "formation": "RBR"
           }
         ]
       },
       "Monthly": {
-        "last_close": 658.15,
-        "as_of": "2026-11-01",
+        "last_close": 665.93,
+        "as_of": "2026-12-01",
         "zones": [
           {
             "type": "Resistance",
-            "low": 733.72,
-            "high": 763.58,
+            "low": 734.35,
+            "high": 762.95,
             "touches": 1,
-            "distance_pct": 13.75,
+            "distance_pct": 12.42,
             "note": "",
             "formation": ""
           },
@@ -322,7 +322,7 @@
             "low": 544.66,
             "high": 602.87,
             "touches": 5,
-            "distance_pct": -12.82,
+            "distance_pct": -13.84,
             "note": "",
             "formation": "RBR"
           },
@@ -331,16 +331,16 @@
             "low": 476.78,
             "high": 526.48,
             "touches": 0,
-            "distance_pct": -23.78,
+            "distance_pct": -24.67,
             "note": "",
             "formation": "DBR"
           },
           {
             "type": "Support",
-            "low": 384.76,
-            "high": 414.62,
+            "low": 385.39,
+            "high": 414.0,
             "touches": 3,
-            "distance_pct": -39.27,
+            "distance_pct": -39.98,
             "note": "",
             "formation": ""
           },
@@ -349,7 +349,7 @@
             "low": 342.35,
             "high": 383.56,
             "touches": 1,
-            "distance_pct": -44.85,
+            "distance_pct": -45.5,
             "note": "",
             "formation": "RBR"
           },
@@ -358,7 +358,7 @@
             "low": 143.46,
             "high": 187.53,
             "touches": 5,
-            "distance_pct": -75.22,
+            "distance_pct": -75.51,
             "note": "",
             "formation": ""
           }
@@ -367,15 +367,15 @@
     },
     "IWM": {
       "Daily": {
-        "last_close": 273.6,
-        "as_of": "2026-11-30",
+        "last_close": 276.75,
+        "as_of": "2026-12-02",
         "zones": [
           {
             "type": "Resistance",
             "low": 297.04,
             "high": 300.39,
             "touches": 2,
-            "distance_pct": 9.18,
+            "distance_pct": 7.94,
             "note": "",
             "formation": ""
           },
@@ -384,7 +384,7 @@
             "low": 286.27,
             "high": 291.41,
             "touches": 28,
-            "distance_pct": 5.57,
+            "distance_pct": 4.37,
             "note": "",
             "formation": "RBR"
           },
@@ -393,7 +393,7 @@
             "low": 284.64,
             "high": 290.68,
             "touches": 7,
-            "distance_pct": 5.25,
+            "distance_pct": 4.06,
             "note": "",
             "formation": ""
           },
@@ -402,7 +402,7 @@
             "low": 277.62,
             "high": 281.03,
             "touches": 3,
-            "distance_pct": 2.15,
+            "distance_pct": 0.99,
             "note": "",
             "formation": ""
           },
@@ -410,8 +410,8 @@
             "type": "Support",
             "low": 270.63,
             "high": 279.08,
-            "touches": 37,
-            "distance_pct": 0.46,
+            "touches": 39,
+            "distance_pct": -0.68,
             "note": "",
             "formation": "DBR"
           },
@@ -420,31 +420,31 @@
             "low": 261.06,
             "high": 267.22,
             "touches": 38,
-            "distance_pct": -3.46,
+            "distance_pct": -4.56,
             "note": "",
             "formation": "RBR"
           }
         ]
       },
       "Weekly": {
-        "last_close": 273.6,
+        "last_close": 276.75,
         "as_of": "2026-11-30",
         "zones": [
           {
             "type": "Resistance",
-            "low": 301.35,
-            "high": 306.55,
+            "low": 301.31,
+            "high": 306.59,
             "touches": 2,
-            "distance_pct": 11.09,
+            "distance_pct": 9.83,
             "note": "",
             "formation": ""
           },
           {
             "type": "Resistance",
-            "low": 284.4,
-            "high": 289.6,
+            "low": 284.36,
+            "high": 289.64,
             "touches": 2,
-            "distance_pct": 4.9,
+            "distance_pct": 3.7,
             "note": "",
             "formation": ""
           },
@@ -453,7 +453,7 @@
             "low": 270.36,
             "high": 279.81,
             "touches": 14,
-            "distance_pct": 0.54,
+            "distance_pct": -0.6,
             "note": "",
             "formation": "RBR"
           },
@@ -462,7 +462,7 @@
             "low": 217.37,
             "high": 225.69,
             "touches": 19,
-            "distance_pct": -19.03,
+            "distance_pct": -19.95,
             "note": "",
             "formation": "RBR"
           },
@@ -471,7 +471,7 @@
             "low": 203.82,
             "high": 213.98,
             "touches": 16,
-            "distance_pct": -23.65,
+            "distance_pct": -24.52,
             "note": "",
             "formation": "DBR"
           },
@@ -480,31 +480,31 @@
             "low": 161.67,
             "high": 171.73,
             "touches": 8,
-            "distance_pct": -39.05,
+            "distance_pct": -39.74,
             "note": "",
             "formation": ""
           }
         ]
       },
       "Monthly": {
-        "last_close": 273.6,
-        "as_of": "2026-11-01",
+        "last_close": 276.75,
+        "as_of": "2026-12-01",
         "zones": [
           {
             "type": "Resistance",
-            "low": 300.05,
-            "high": 310.31,
+            "low": 300.23,
+            "high": 310.13,
             "touches": 1,
-            "distance_pct": 11.54,
+            "distance_pct": 10.27,
             "note": "",
             "formation": ""
           },
           {
             "type": "Support",
-            "low": 228.9,
+            "low": 245.12,
             "high": 258.2,
             "touches": 4,
-            "distance_pct": -10.98,
+            "distance_pct": -9.07,
             "note": "",
             "formation": "RBR"
           },
@@ -513,7 +513,7 @@
             "low": 228.63,
             "high": 244.98,
             "touches": 5,
-            "distance_pct": -12.92,
+            "distance_pct": -13.91,
             "note": "",
             "formation": ""
           },
@@ -522,7 +522,7 @@
             "low": 214.6,
             "high": 227.17,
             "touches": 7,
-            "distance_pct": -19.27,
+            "distance_pct": -20.19,
             "note": "",
             "formation": "RBR"
           },
@@ -531,7 +531,7 @@
             "low": 191.34,
             "high": 210.8,
             "touches": 6,
-            "distance_pct": -26.51,
+            "distance_pct": -27.35,
             "note": "",
             "formation": "RBR"
           },
@@ -540,7 +540,7 @@
             "low": 160.63,
             "high": 173.39,
             "touches": 9,
-            "distance_pct": -39.42,
+            "distance_pct": -40.11,
             "note": "",
             "formation": ""
           }
@@ -549,15 +549,15 @@
     },
     "DIA": {
       "Daily": {
-        "last_close": 507.43,
-        "as_of": "2026-11-30",
+        "last_close": 512.69,
+        "as_of": "2026-12-02",
         "zones": [
           {
             "type": "Resistance",
             "low": 534.96,
             "high": 539.37,
             "touches": 2,
-            "distance_pct": 5.86,
+            "distance_pct": 4.77,
             "note": "",
             "formation": ""
           },
@@ -566,7 +566,7 @@
             "low": 526.83,
             "high": 532.54,
             "touches": 4,
-            "distance_pct": 4.26,
+            "distance_pct": 3.19,
             "note": "",
             "formation": ""
           },
@@ -575,7 +575,7 @@
             "low": 515.19,
             "high": 523.68,
             "touches": 8,
-            "distance_pct": 2.37,
+            "distance_pct": 1.32,
             "note": "",
             "formation": "DBR"
           },
@@ -584,16 +584,16 @@
             "low": 512.23,
             "high": 517.75,
             "touches": 4,
-            "distance_pct": 1.38,
-            "note": "",
+            "distance_pct": 0.34,
+            "note": "price inside zone",
             "formation": ""
           },
           {
             "type": "Support",
             "low": 507.89,
             "high": 512.3,
-            "touches": 20,
-            "distance_pct": 0.53,
+            "touches": 22,
+            "distance_pct": -0.51,
             "note": "",
             "formation": "RBR"
           },
@@ -601,32 +601,32 @@
             "type": "Support",
             "low": 500.1,
             "high": 508.74,
-            "touches": 14,
-            "distance_pct": -0.59,
+            "touches": 15,
+            "distance_pct": -1.61,
             "note": "",
             "formation": "DBR"
           }
         ]
       },
       "Weekly": {
-        "last_close": 507.43,
+        "last_close": 512.69,
         "as_of": "2026-11-30",
         "zones": [
           {
             "type": "Resistance",
-            "low": 542.76,
-            "high": 550.74,
+            "low": 542.68,
+            "high": 550.82,
             "touches": 1,
-            "distance_pct": 7.75,
+            "distance_pct": 6.64,
             "note": "",
             "formation": ""
           },
           {
             "type": "Resistance",
-            "low": 530.58,
-            "high": 538.56,
+            "low": 530.5,
+            "high": 538.64,
             "touches": 2,
-            "distance_pct": 5.35,
+            "distance_pct": 4.27,
             "note": "",
             "formation": ""
           },
@@ -635,25 +635,16 @@
             "low": 514.72,
             "high": 528.47,
             "touches": 13,
-            "distance_pct": 2.79,
+            "distance_pct": 1.74,
             "note": "",
             "formation": "RBR"
-          },
-          {
-            "type": "Resistance",
-            "low": 510.73,
-            "high": 518.71,
-            "touches": 1,
-            "distance_pct": 1.44,
-            "note": "",
-            "formation": ""
           },
           {
             "type": "Support",
             "low": 484.25,
             "high": 496.34,
             "touches": 12,
-            "distance_pct": -3.38,
+            "distance_pct": -4.37,
             "note": "",
             "formation": "RBR"
           },
@@ -662,31 +653,40 @@
             "low": 417.02,
             "high": 433.04,
             "touches": 20,
-            "distance_pct": -16.24,
+            "distance_pct": -17.1,
             "note": "",
             "formation": "RBR"
+          },
+          {
+            "type": "Support",
+            "low": 339.78,
+            "high": 348.22,
+            "touches": 7,
+            "distance_pct": -32.93,
+            "note": "",
+            "formation": ""
           }
         ]
       },
       "Monthly": {
-        "last_close": 507.43,
-        "as_of": "2026-11-01",
+        "last_close": 512.69,
+        "as_of": "2026-12-01",
         "zones": [
           {
             "type": "Resistance",
-            "low": 539.87,
-            "high": 553.63,
+            "low": 540.2,
+            "high": 553.3,
             "touches": 1,
-            "distance_pct": 7.75,
+            "distance_pct": 6.64,
             "note": "",
             "formation": ""
           },
           {
             "type": "Support",
-            "low": 444.12,
-            "high": 457.87,
+            "low": 444.45,
+            "high": 457.54,
             "touches": 2,
-            "distance_pct": -11.12,
+            "distance_pct": -12.03,
             "note": "",
             "formation": ""
           },
@@ -695,7 +695,7 @@
             "low": 400.81,
             "high": 433.2,
             "touches": 7,
-            "distance_pct": -17.82,
+            "distance_pct": -18.66,
             "note": "",
             "formation": "RBR"
           },
@@ -704,16 +704,16 @@
             "low": 376.14,
             "high": 401.0,
             "touches": 3,
-            "distance_pct": -23.42,
+            "distance_pct": -24.21,
             "note": "",
             "formation": "RBR"
           },
           {
             "type": "Support",
-            "low": 361.03,
-            "high": 374.79,
+            "low": 361.36,
+            "high": 374.46,
             "touches": 2,
-            "distance_pct": -27.5,
+            "distance_pct": -28.24,
             "note": "",
             "formation": ""
           },
@@ -722,7 +722,7 @@
             "low": 335.99,
             "high": 356.6,
             "touches": 21,
-            "distance_pct": -31.76,
+            "distance_pct": -32.46,
             "note": "",
             "formation": "RBR"
           }
@@ -731,15 +731,15 @@
     },
     "NVDA": {
       "Daily": {
-        "last_close": 152.55,
-        "as_of": "2026-11-30",
+        "last_close": 151.54,
+        "as_of": "2026-12-02",
         "zones": [
           {
             "type": "Support",
             "low": 208.78,
             "high": 217.86,
             "touches": 51,
-            "distance_pct": 39.84,
+            "distance_pct": 40.77,
             "note": "",
             "formation": "DBR"
           },
@@ -748,7 +748,7 @@
             "low": 207.25,
             "high": 216.83,
             "touches": 6,
-            "distance_pct": 38.77,
+            "distance_pct": 39.7,
             "note": "",
             "formation": ""
           },
@@ -757,16 +757,16 @@
             "low": 194.74,
             "high": 203.0,
             "touches": 30,
-            "distance_pct": 30.36,
+            "distance_pct": 31.24,
             "note": "",
             "formation": "DBR"
           },
           {
             "type": "Resistance",
-            "low": 188.0,
+            "low": 188.88,
             "high": 199.34,
-            "touches": 12,
-            "distance_pct": 26.66,
+            "touches": 11,
+            "distance_pct": 27.82,
             "note": "",
             "formation": ""
           },
@@ -775,7 +775,7 @@
             "low": 171.03,
             "high": 179.58,
             "touches": 22,
-            "distance_pct": 14.92,
+            "distance_pct": 15.69,
             "note": "",
             "formation": "DBR"
           },
@@ -783,23 +783,23 @@
             "type": "Resistance",
             "low": 164.27,
             "high": 179.18,
-            "touches": 6,
-            "distance_pct": 13.3,
+            "touches": 7,
+            "distance_pct": 13.93,
             "note": "",
             "formation": ""
           }
         ]
       },
       "Weekly": {
-        "last_close": 152.55,
+        "last_close": 151.54,
         "as_of": "2026-11-30",
         "zones": [
           {
             "type": "Resistance",
-            "low": 233.03,
-            "high": 243.42,
+            "low": 232.91,
+            "high": 243.54,
             "touches": 3,
-            "distance_pct": 56.16,
+            "distance_pct": 57.21,
             "note": "",
             "formation": ""
           },
@@ -808,7 +808,7 @@
             "low": 190.01,
             "high": 208.75,
             "touches": 3,
-            "distance_pct": 30.7,
+            "distance_pct": 31.57,
             "note": "",
             "formation": "RBR"
           },
@@ -817,7 +817,7 @@
             "low": 176.76,
             "high": 197.63,
             "touches": 6,
-            "distance_pct": 23.8,
+            "distance_pct": 24.63,
             "note": "",
             "formation": ""
           },
@@ -826,7 +826,7 @@
             "low": 176.76,
             "high": 195.62,
             "touches": 31,
-            "distance_pct": 22.05,
+            "distance_pct": 22.87,
             "note": "",
             "formation": "RBR"
           },
@@ -835,40 +835,40 @@
             "low": 152.89,
             "high": 171.03,
             "touches": 6,
-            "distance_pct": 6.52,
+            "distance_pct": 7.23,
             "note": "",
             "formation": ""
           },
           {
             "type": "Support",
-            "low": 128.74,
-            "high": 144.42,
-            "touches": 25,
-            "distance_pct": -10.47,
+            "low": 135.4,
+            "high": 146.2,
+            "touches": 2,
+            "distance_pct": -7.08,
             "note": "",
             "formation": "RBR"
           }
         ]
       },
       "Monthly": {
-        "last_close": 152.55,
-        "as_of": "2026-11-01",
+        "last_close": 151.52,
+        "as_of": "2026-12-01",
         "zones": [
           {
             "type": "Resistance",
-            "low": 227.45,
-            "high": 245.63,
+            "low": 227.89,
+            "high": 245.19,
             "touches": 1,
-            "distance_pct": 55.06,
+            "distance_pct": 56.11,
             "note": "",
             "formation": ""
           },
           {
             "type": "Resistance",
-            "low": 203.1,
-            "high": 221.28,
+            "low": 203.54,
+            "high": 220.84,
             "touches": 1,
-            "distance_pct": 39.1,
+            "distance_pct": 40.04,
             "note": "",
             "formation": ""
           },
@@ -877,7 +877,7 @@
             "low": 190.01,
             "high": 214.39,
             "touches": 3,
-            "distance_pct": 32.55,
+            "distance_pct": 33.45,
             "note": "",
             "formation": "RBR"
           },
@@ -886,60 +886,51 @@
             "low": 140.76,
             "high": 164.27,
             "touches": 3,
-            "distance_pct": 0.11,
+            "distance_pct": 0.79,
             "note": "price inside zone",
             "formation": ""
+          },
+          {
+            "type": "Support",
+            "low": 86.62,
+            "high": 115.1,
+            "touches": 0,
+            "distance_pct": -33.43,
+            "note": "",
+            "formation": "DBR"
           },
           {
             "type": "Support",
             "low": 61.65,
             "high": 97.4,
             "touches": 2,
-            "distance_pct": -47.87,
+            "distance_pct": -47.52,
             "note": "",
             "formation": "RBR"
-          },
-          {
-            "type": "Support",
-            "low": -1.57,
-            "high": 16.62,
-            "touches": 8,
-            "distance_pct": -95.07,
-            "note": "",
-            "formation": ""
           }
         ]
       }
     },
     "RIVN": {
       "Daily": {
-        "last_close": 12.24,
-        "as_of": "2026-11-30",
+        "last_close": 12.35,
+        "as_of": "2026-12-02",
         "zones": [
           {
             "type": "Resistance",
             "low": 16.99,
-            "high": 17.32,
+            "high": 17.31,
             "touches": 3,
-            "distance_pct": 40.13,
+            "distance_pct": 38.88,
             "note": "",
             "formation": ""
-          },
-          {
-            "type": "Support",
-            "low": 16.76,
-            "high": 17.49,
-            "touches": 36,
-            "distance_pct": 39.89,
-            "note": "",
-            "formation": "RBR"
           },
           {
             "type": "Support",
             "low": 15.3,
             "high": 15.95,
             "touches": 30,
-            "distance_pct": 27.66,
+            "distance_pct": 26.52,
             "note": "",
             "formation": "DBR"
           },
@@ -948,7 +939,7 @@
             "low": 15.35,
             "high": 15.73,
             "touches": 3,
-            "distance_pct": 26.72,
+            "distance_pct": 25.59,
             "note": "",
             "formation": ""
           },
@@ -957,31 +948,40 @@
             "low": 14.85,
             "high": 15.45,
             "touches": 55,
-            "distance_pct": 23.77,
+            "distance_pct": 22.67,
             "note": "",
             "formation": "DBR"
+          },
+          {
+            "type": "Support",
+            "low": 14.07,
+            "high": 14.86,
+            "touches": 23,
+            "distance_pct": 17.15,
+            "note": "",
+            "formation": "RBR"
           },
           {
             "type": "Resistance",
             "low": 14.24,
             "high": 14.69,
             "touches": 7,
-            "distance_pct": 17.91,
+            "distance_pct": 16.86,
             "note": "",
             "formation": ""
           }
         ]
       },
       "Weekly": {
-        "last_close": 12.24,
+        "last_close": 12.35,
         "as_of": "2026-11-30",
         "zones": [
           {
             "type": "Resistance",
             "low": 18.07,
-            "high": 19.25,
-            "touches": 5,
-            "distance_pct": 52.3,
+            "high": 19.48,
+            "touches": 6,
+            "distance_pct": 52.07,
             "note": "",
             "formation": ""
           },
@@ -990,16 +990,25 @@
             "low": 14.97,
             "high": 16.31,
             "touches": 58,
-            "distance_pct": 27.78,
+            "distance_pct": 26.64,
             "note": "",
             "formation": "DBR"
+          },
+          {
+            "type": "Resistance",
+            "low": 15.12,
+            "high": 16.17,
+            "touches": 5,
+            "distance_pct": 26.49,
+            "note": "",
+            "formation": ""
           },
           {
             "type": "Resistance",
             "low": 13.3,
             "high": 14.59,
             "touches": 10,
-            "distance_pct": 15.38,
+            "distance_pct": 14.35,
             "note": "",
             "formation": ""
           },
@@ -1008,7 +1017,7 @@
             "low": 13.31,
             "high": 14.37,
             "touches": 44,
-            "distance_pct": 13.07,
+            "distance_pct": 12.06,
             "note": "",
             "formation": "RBR"
           },
@@ -1017,40 +1026,31 @@
             "low": 11.89,
             "high": 13.56,
             "touches": 40,
-            "distance_pct": 3.96,
+            "distance_pct": 3.04,
             "note": "",
             "formation": "DBR"
-          },
-          {
-            "type": "Resistance",
-            "low": 11.57,
-            "high": 12.77,
-            "touches": 7,
-            "distance_pct": 0.11,
-            "note": "price inside zone",
-            "formation": ""
           }
         ]
       },
       "Monthly": {
-        "last_close": 12.24,
-        "as_of": "2026-11-01",
+        "last_close": 12.35,
+        "as_of": "2026-12-01",
         "zones": [
           {
             "type": "Resistance",
-            "low": 27.0,
-            "high": 29.12,
+            "low": 27.03,
+            "high": 29.09,
             "touches": 1,
-            "distance_pct": 129.25,
+            "distance_pct": 127.21,
             "note": "",
             "formation": ""
           },
           {
             "type": "Resistance",
-            "low": 21.63,
-            "high": 23.75,
+            "low": 21.66,
+            "high": 23.72,
             "touches": 1,
-            "distance_pct": 85.38,
+            "distance_pct": 83.72,
             "note": "",
             "formation": ""
           },
@@ -1059,7 +1059,7 @@
             "low": 16.65,
             "high": 20.2,
             "touches": 5,
-            "distance_pct": 50.5,
+            "distance_pct": 49.16,
             "note": "",
             "formation": ""
           },
@@ -1068,7 +1068,7 @@
             "low": 15.12,
             "high": 18.77,
             "touches": 21,
-            "distance_pct": 38.44,
+            "distance_pct": 37.21,
             "note": "",
             "formation": "DBR"
           },
@@ -1076,8 +1076,8 @@
             "type": "Support",
             "low": 11.68,
             "high": 16.75,
-            "touches": 36,
-            "distance_pct": 16.14,
+            "touches": 37,
+            "distance_pct": 15.1,
             "note": "",
             "formation": "DBR"
           },
@@ -1085,8 +1085,8 @@
             "type": "Support",
             "low": 8.26,
             "high": 12.13,
-            "touches": 11,
-            "distance_pct": -16.71,
+            "touches": 12,
+            "distance_pct": -17.45,
             "note": "",
             "formation": "DBR"
           }
